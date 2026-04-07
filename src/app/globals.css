@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #157A4F;
+  --secondary: #F5B849;
+  --neutral-base: #F8F6F2;
+  --text-main: #333333;
+  --success: #4CAF50;
+  --warning: #F9A641;
+  --error: #E04F4D;
+  --font-dm-sans: 'DM Sans', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-dm-sans);
+  background-color: var(--neutral-base);
+  color: var(--text-main);
+}
+
+.btn-primary {
+  background-color: var(--secondary);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+}
+.btn-primary:hover { opacity: 0.88; }
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: border-color 0.2s;
+}
+.btn-outline:hover { border-color: var(--primary); }
+
+/* Star rating */
+.star { cursor: pointer; font-size: 28px; color: #ddd; transition: color 0.15s; }
+.star.filled { color: var(--secondary); }
+.star:hover { color: var(--secondary); }
